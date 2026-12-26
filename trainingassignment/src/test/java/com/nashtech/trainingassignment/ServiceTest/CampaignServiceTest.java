@@ -18,7 +18,7 @@ import com.nashtech.trainingassignment.utils.HttpRequest;
 
 @ExtendWith(MockitoExtension.class)
 public class CampaignServiceTest {
-	String token = "8fc7854be9412a39df88a761e22461ab875696fe";
+	String token = System.getenv("TIKTOK_ACCESS_TOKEN");
 	String advertiser_id = "6791983391823626245";
 	String PATH = "/open_api/v1.2/campaign/get/";
 
