@@ -10,7 +10,7 @@ import org.junit.jupiter.api.Test;
 import com.nashtech.trainingassignment.utils.HttpRequest;
 
 public class HttpRequestTest {
-	private String token = "8fc7854be9412a39df88a761e22461ab875696fe";
+	private String token = System.getenv("TIKTOK_ACCESS_TOKEN");
 	private String advertiser_id = "6791983391823626245";
 	private String PATH = "/open_api/v1.2/ad/get/";
 	private HttpRequest httpRequest;
